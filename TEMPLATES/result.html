@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinWise AI Recommendation</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="hero">
+
+    <h1>🎯 Your Investment Recommendation</h1>
+
+    <div class="result-card">
+
+        <h2>{{ recommendation }}</h2>
+
+        <hr>
+
+        <p><strong>👤 Age:</strong> {{ age }}</p>
+        <p><strong>💰 Monthly Income:</strong> ₹{{ income }}</p>
+        <p><strong>💵 Monthly Investment:</strong> ₹{{ investment }}</p>
+        <p><strong>⚠️ Risk:</strong> {{ risk }}</p>
+        <p><strong>🎯 Goal:</strong> {{ goal }}</p>
+        <hr>
+
+<h3>Estimated SIP Value (20 Years)</h3>
+
+<p><strong>₹{{ future_value }}</strong></p>
+
+<p>
+Assuming a 12% annual return. This is an estimate for educational purposes only and not a guaranteed return.
+</p>
+
+        <hr>
+
+        <h3>Why this recommendation?</h3>
+
+        <p>
+            This recommendation is based on your selected risk profile and investment goal.
+            It is meant for educational purposes and should not be treated as financial advice.
+        </p>
+
+        <br>
+
+        <a href="/planner">
+            <button>Plan Again</button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

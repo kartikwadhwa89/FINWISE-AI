@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Planner</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="hero">
+
+        <h1>Investment Planner</h1>
+
+        <p>Enter your details below</p>
+
+        <form action="/recommend" method="POST">
+
+            <input type="number" name="age" placeholder="Age" required>
+
+            <input type="number" name="income" placeholder="Monthly Income" required>
+
+            <input type="number" name="investment" placeholder="Monthly Investment" required>
+
+            <select name="risk" required>
+                <option value="" disabled selected>Select Risk</option>
+                <option>Low</option>
+                <option>Moderate</option>
+                <option>High</option>
+            </select>
+
+            <select name="goal" required>
+                <option value="" disabled selected>Select Goal</option>
+                <option>Wealth Creation</option>
+                <option>Retirement</option>
+                <option>Buying a House</option>
+                <option>Emergency Fund</option>
+                <option>Child Education</option>
+            </select>
+
+            <button type="submit">Generate Plan</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
