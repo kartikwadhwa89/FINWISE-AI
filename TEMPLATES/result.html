@@ -26,23 +26,27 @@
         <p><strong>💵 Monthly Investment:</strong> ₹{{ investment }}</p>
         <p><strong>⚠️ Risk:</strong> {{ risk }}</p>
         <p><strong>🎯 Goal:</strong> {{ goal }}</p>
+        <p><strong>⏳ Investment Duration:</strong> {{ years }} Years</p>
+
         <hr>
 
-<h3>Estimated SIP Value (20 Years)</h3>
+        <h3>Estimated SIP Value</h3>
 
-<p><strong>₹{{ future_value }}</strong></p>
+        <p><strong>₹{{ "{:,.0f}".format(future_value) }}</strong></p>
 
-<p>
-Assuming a 12% annual return. This is an estimate for educational purposes only and not a guaranteed return.
-</p>
+        <p>
+            Assuming a <strong>{{ return_rate }}% annual return</strong>. This is an estimate
+            for educational purposes only and not a guaranteed return.
+        </p>
 
         <hr>
 
         <h3>Why this recommendation?</h3>
 
         <p>
-            This recommendation is based on your selected risk profile and investment goal.
-            It is meant for educational purposes and should not be treated as financial advice.
+            Based on your selected <strong>risk profile</strong> and
+            <strong>investment goal</strong>, FinWise AI recommends a suitable
+            mutual fund category. Always review fund details before investing.
         </p>
 
         <br>
@@ -54,6 +58,10 @@ Assuming a 12% annual return. This is an estimate for educational purposes only 
     </div>
 
 </div>
+
+<footer>
+    <p>© 2026 FinWise AI | Built by Kartik</p>
+</footer>
 
 </body>
 
