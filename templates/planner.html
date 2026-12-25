@@ -5,33 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Investment Planner</title>
-
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 
 <body>
-
 <div class="hero">
-
     <h1>Investment Planner</h1>
-
     <p>Enter your investment details below</p>
-
     <form action="/recommend" method="POST">
-
         <input type="number" name="age" placeholder="Age" required>
-
         <input type="number" name="income" placeholder="Monthly Income (₹)" required>
-
         <input type="number" name="investment" placeholder="Monthly Investment (₹)" required>
-
         <select name="risk" required>
             <option value="">Select Risk Profile</option>
             <option value="Low">Low</option>
             <option value="Moderate">Moderate</option>
             <option value="High">High</option>
         </select>
-
         <select name="goal" required>
             <option value="">Select Investment Goal</option>
             <option value="Wealth Creation">Wealth Creation</option>
@@ -40,7 +30,6 @@
             <option value="Emergency Fund">Emergency Fund</option>
             <option value="Child Education">Child Education</option>
         </select>
-
         <select name="years" required>
             <option value="">Select Investment Duration</option>
             <option value="5">5 Years</option>
@@ -49,7 +38,6 @@
             <option value="20">20 Years</option>
             <option value="30">30 Years</option>
         </select>
-
         <select name="return_rate" required>
             <option value="">Select Expected Annual Return</option>
             <option value="8">8%</option>
@@ -57,13 +45,8 @@
             <option value="12">12%</option>
             <option value="15">15%</option>
         </select>
-
         <button type="submit">Generate Plan</button>
-
     </form>
-
 </div>
-
 </body>
-
 </html>
